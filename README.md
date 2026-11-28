@@ -106,7 +106,7 @@ The app uses a database named `bittree` and a collection named `links`. MongoDB 
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open https://short-links-inky.vercel.app/ in your browser.
 
 ## 📜 Available Scripts
 
